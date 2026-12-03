@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "probevid"
+version = "0.1.0"
+description = "LLM-assisted systematic review of probiotic RCTs, validated against a Cochrane review: PubMed search, Claude screening and data extraction, metafor meta-analysis."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Zijian Qiu" }]
+dependencies = [
+    "anthropic>=2.0",
+    "httpx>=0.27",
+    "pydantic>=2.6",
+    "truststore>=0.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+probevid = "probevid.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

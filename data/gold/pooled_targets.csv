@@ -1,0 +1,67 @@
+analysis,title,n_studies,n_participants,method,estimate,ci_low,ci_high
+1.1,Diarrhoea lasting ≥ 48 hours,36,6053,"Risk Ratio (M-H, Random, 95% CI)",0.64,0.52,0.79
+1.2,Mean duration of diarrhoea,56,9138,"Mean Difference (IV, Random, 95% CI)",-21.29,-26.88,-15.71
+2.1,Number of people hospitalized in community studies,7,2333,"Risk Ratio (M-H, Random, 95% CI)",1.21,0.86,1.69
+2.2,Duration of hospitalization in inpatient studies,24,4056,"Mean Difference (IV, Random, 95% CI)",-18.03,-27.28,-8.78
+2.3,Diarrhoea lasting ≥ 14 days,9,2928,"Risk Ratio (M-H, Random, 95% CI)",0.49,0.16,1.53
+3.1,Diarrhoea lasting ≥ 48 hours,15,,"Risk Ratio (M-H, Random, 95% CI)",,,
+3.1.1,Lactobacillus rhamnosus GG,6,1557,"Risk Ratio (M-H, Random, 95% CI)",0.79,0.65,0.97
+3.1.2,Saccharomyces boulardii,9,1823,"Risk Ratio (M-H, Random, 95% CI)",0.7,0.37,1.33
+3.2,Mean duration of diarrhoea,31,,"Mean Difference (IV, Random, 95% CI)",,,
+3.2.1,Lactobacillus rhamnosus GG,14,3344,"Mean Difference (IV, Random, 95% CI)",-22.5,-32.73,-12.26
+3.2.2,Saccharomyces boulardii,11,1617,"Mean Difference (IV, Random, 95% CI)",-24.64,-35.3,-13.98
+3.2.3,Lactobacillus reuteri,6,433,"Mean Difference (IV, Random, 95% CI)",-22.83,-31.95,-13.72
+4.1,Mean duration of diarrhoea,20,1414,"Mean Difference (IV, Random, 95% CI)",-22.06,-29.93,-14.18
+5.1,Diarrhoea lasting ≥ 48 hours,31,,"Risk Ratio (M-H, Random, 95% CI)",,,
+5.1.1,Participants aged < 5 years,26,5033,"Risk Ratio (M-H, Random, 95% CI)",0.72,0.59,0.88
+5.1.2,Participants aged ≥ 18 years,5,393,"Risk Ratio (M-H, Random, 95% CI)",0.62,0.54,0.71
+5.2,Mean duration of diarrhoea,45,,"Mean Difference (IV, Random, 95% CI)",,,
+5.2.1,Participants aged < 5 years,45,6697,"Mean Difference (IV, Random, 95% CI)",-21.63,-27.83,-15.42
+6.1,Diarrhoea lasting ≥ 48 hours,21,,"Risk Ratio (M-H, Random, 95% CI)",,,
+6.1.1,Inpatient,21,2354,"Risk Ratio (M-H, Random, 95% CI)",0.62,0.52,0.74
+6.2,Mean duration of diarrhoea,44,,"Mean Difference (IV, Random, 95% CI)",,,
+6.2.1,Inpatient,36,5071,"Mean Difference (IV, Random, 95% CI)",-21.71,-29.72,-13.7
+6.2.2,Outpatient,8,828,"Mean Difference (IV, Random, 95% CI)",-28.55,-43.09,-14.01
+7.1,Diarrhoea lasting ≥ 48 hours,33,,"Risk Ratio (M-H, Random, 95% CI)",,,
+7.1.1,Child and adult mortality low or very low,23,4100,"Risk Ratio (M-H, Random, 95% CI)",0.62,0.54,0.71
+7.1.2,Child or adult mortality high,10,1505,"Risk Ratio (M-H, Random, 95% CI)",0.79,0.59,1.06
+7.2,Mean duration of diarrhoea,53,,"Mean Difference (IV, Random, 95% CI)",,,
+7.2.1,Child and adult mortality low or very low,34,5225,"Mean Difference (IV, Random, 95% CI)",-19.18,-24.98,-13.39
+7.2.2,Child or adult mortality high,19,3465,"Mean Difference (IV, Random, 95% CI)",-24.05,-35.28,-12.83
+8.1,Diarrhoea lasting ≥ 48 hours,8,,"Risk Ratio (M-H, Random, 95% CI)",,,
+8.1.1,Eur‐A,8,500,"Risk Ratio (M-H, Random, 95% CI)",0.54,0.43,0.7
+8.2,Mean duration of diarrhoea,35,,"Mean Difference (IV, Random, 95% CI)",,,
+8.2.1,Eur‐A,8,601,"Mean Difference (IV, Random, 95% CI)",-32.95,-45.4,-20.5
+8.2.2,Eur‐B,9,1271,"Mean Difference (IV, Random, 95% CI)",-16.33,-23.63,-9.03
+8.2.3,Sear‐D,12,2402,"Mean Difference (IV, Random, 95% CI)",-17.42,-27.09,-7.75
+8.2.4,Wpr‐B,6,850,"Mean Difference (IV, Random, 95% CI)",-17.14,-26.05,-8.23
+9.1,Diarrhoea lasting ≥ 48 hours,8,1717,"Risk Ratio (M-H, Random, 95% CI)",0.8,0.67,0.95
+9.2,Duration of diarrhoea,6,1674,"Mean Difference (IV, Random, 95% CI)",-18.94,-37.35,-0.52
+10.1,Duration of diarrhoea,7,934,"Mean Difference (IV, Random, 95% CI)",-14.68,-22.94,-6.42
+11.1,Diarrhoea lasting ≥ 48 hours,36,,"Risk Ratio (M-H, Random, 95% CI)",,,
+11.1.1,Adequate random sequence generation,19,4183,"Risk Ratio (M-H, Random, 95% CI)",0.76,0.66,0.86
+11.1.2,Adequate allocation concealment,4,2203,"Risk Ratio (M-H, Random, 95% CI)",1.0,0.99,1.01
+11.1.3,Adequate blinding of participants and personnel,16,3677,"Risk Ratio (M-H, Random, 95% CI)",0.69,0.6,0.81
+11.1.4,Adequate blinding of outcome assessment,16,3941,"Risk Ratio (M-H, Random, 95% CI)",0.73,0.65,0.83
+11.1.5,Adequate participant follow‐up,25,4622,"Risk Ratio (M-H, Random, 95% CI)",0.63,0.5,0.8
+11.1.6,Adequate outcome reporting,33,5803,"Risk Ratio (M-H, Random, 95% CI)",0.65,0.53,0.81
+11.1.7,Low risk of bias for all parameters,2,1770,"Risk Ratio (M-H, Random, 95% CI)",1.0,0.91,1.09
+11.2,Mean duration of diarrhoea,56,,"Mean Difference (IV, Random, 95% CI)",,,
+11.2.1,Adequate random sequence generation,28,5949,"Mean Difference (IV, Random, 95% CI)",-22.2,-30.88,-13.51
+11.2.2,Adequate allocation concealment,10,3599,"Mean Difference (IV, Random, 95% CI)",-11.77,-24.11,0.57
+11.2.3,Adequate blinding of participants and personnel,22,4956,"Mean Difference (IV, Random, 95% CI)",-18.78,-30.37,-7.18
+11.2.4,Adequate blinding of outcome assessment,24,5630,"Mean Difference (IV, Random, 95% CI)",-21.43,-31.85,-11.02
+11.2.5,Adequate participant follow‐up,43,7785,"Mean Difference (IV, Random, 95% CI)",-20.93,-27.24,-14.62
+11.2.6,Adequate outcome reporting,53,8861,"Mean Difference (IV, Random, 95% CI)",-21.6,-27.39,-15.81
+11.2.7,Low risk of bias for all parameters,6,3058,"Mean Difference (IV, Random, 95% CI)",-8.64,-29.38,12.1
+12.1,Diarrhoea lasting ≥ 48 hours,36,,"Risk Ratio (M-H, Random, 95% CI)",,,
+12.1.1,1980s,4,187,"Risk Ratio (M-H, Random, 95% CI)",0.5,0.34,0.74
+12.1.2,1990s,7,589,"Risk Ratio (M-H, Random, 95% CI)",0.68,0.54,0.86
+12.1.3,2000s,10,1305,"Risk Ratio (M-H, Random, 95% CI)",0.62,0.52,0.74
+12.1.4,2010s,15,3972,"Risk Ratio (M-H, Random, 95% CI)",0.78,0.63,0.98
+12.2,Mean duration of diarrhoea,56,,"Mean Difference (IV, Random, 95% CI)",,,
+12.2.1,1990s,6,377,"Mean Difference (IV, Random, 95% CI)",-33.18,-51.33,-15.03
+12.2.2,2000s,22,3471,"Mean Difference (IV, Random, 95% CI)",-24.08,-36.09,-12.07
+12.2.3,2010s,28,5290,"Mean Difference (IV, Random, 95% CI)",-17.15,-22.27,-12.03
+13.1,Diarrhoea lasting ≥ 48 hours,8,2756,"Risk Ratio (M-H, Random, 95% CI)",0.81,0.7,0.93
+13.2,Mean duration of diarrhoea,12,3437,"Mean Difference (IV, Random, 95% CI)",-16.43,-22.43,-10.43

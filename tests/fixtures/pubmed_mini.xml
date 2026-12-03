@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<!-- Synthetic fixture shaped like PubMed efetch output. All content is invented. -->
+<PubmedArticleSet>
+  <PubmedArticle>
+    <MedlineCitation><PMID>1001</PMID>
+      <Article><Journal><Title>Journal of Examples</Title><JournalIssue><PubDate><Year>2001</Year></PubDate></JournalIssue></Journal>
+        <ArticleTitle>A randomized trial of <i>Lactobacillus</i> GG in acute diarrhoea</ArticleTitle>
+        <Abstract><AbstractText Label="METHODS">Children were randomly assigned.</AbstractText>
+          <AbstractText Label="RESULTS">Diarrhoea lasted 61.2 ± 25.0 h with LGG (n = 50) and 73.5 ± 33.1 h with placebo (n = 48).</AbstractText></Abstract>
+        <Language>eng</Language>
+        <PublicationTypeList><PublicationType>Journal Article</PublicationType><PublicationType>Randomized Controlled Trial</PublicationType></PublicationTypeList>
+      </Article></MedlineCitation>
+    <PubmedData><ArticleIdList><ArticleId IdType="pubmed">1001</ArticleId><ArticleId IdType="doi">10.0000/x</ArticleId><ArticleId IdType="pmc">PMC111</ArticleId></ArticleIdList></PubmedData>
+  </PubmedArticle>
+  <PubmedArticle>
+    <MedlineCitation><PMID>1002</PMID>
+      <Article><Journal><Title>Old Journal</Title><JournalIssue><PubDate><MedlineDate>1999 Jan-Feb</MedlineDate></PubDate></JournalIssue></Journal>
+        <ArticleTitle>Two probiotics compared</ArticleTitle>
+        <Language>fre</Language>
+        <PublicationTypeList><PublicationType>Journal Article</PublicationType></PublicationTypeList>
+      </Article></MedlineCitation>
+    <PubmedData><ArticleIdList><ArticleId IdType="pubmed">1002</ArticleId></ArticleIdList></PubmedData>
+  </PubmedArticle>
+</PubmedArticleSet>

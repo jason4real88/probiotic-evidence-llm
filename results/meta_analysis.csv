@@ -1,0 +1,11 @@
+"outcome","subset","method","k","participants","estimate","ci_low","ci_high","i2","tau2","cochrane_k","cochrane_participants","cochrane_estimate","cochrane_ci_low","cochrane_ci_high"
+"diarrhoea_48h_RR","verified","DL",2,127,0.482,0.334,0.695,0,0,36,6053,0.64,0.52,0.79
+"diarrhoea_48h_RR","verified","REML",2,127,0.482,0.334,0.695,0,0,36,6053,0.64,0.52,0.79
+"diarrhoea_48h_RR","all","DL",2,127,0.482,0.334,0.695,0,0,36,6053,0.64,0.52,0.79
+"diarrhoea_48h_RR","all","REML",2,127,0.482,0.334,0.695,0,0,36,6053,0.64,0.52,0.79
+"duration_hours_MD","verified","DL",5,549,-23.415,-32.33,-14.5,56.5,55.7,56,9138,-21.29,-26.88,-15.71
+"duration_hours_MD","verified","REML",5,549,-23.326,-32.046,-14.607,54.6,51.5,56,9138,-21.29,-26.88,-15.71
+"duration_hours_MD","verified_incl_approx","DL",7,1505,-18.7,-27.466,-9.935,70.9,91.3,56,9138,-21.29,-26.88,-15.71
+"duration_hours_MD","verified_incl_approx","REML",7,1505,-18.746,-27.656,-9.837,71.9,95.7,56,9138,-21.29,-26.88,-15.71
+"duration_hours_MD","all","DL",7,1505,-18.7,-27.466,-9.935,70.9,91.3,56,9138,-21.29,-26.88,-15.71
+"duration_hours_MD","all","REML",7,1505,-18.746,-27.656,-9.837,71.9,95.7,56,9138,-21.29,-26.88,-15.71

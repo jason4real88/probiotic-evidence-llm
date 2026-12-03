@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic fixture shaped like a Cochrane review in PMC JATS. All content is invented. -->
+<article>
+  <body>
+    <sec><title>Characteristics of included studies [ordered by study ID]</title>
+      <table-wrap><caption><p>Alpha 2001</p></caption><table><tbody>
+        <tr><td>Study characteristics</td></tr>
+        <tr><td>Methods</td><td>Double-blind randomized controlled trial</td></tr>
+        <tr><td>Interventions</td><td>Lactobacillus casei, strain GG 10^10 CFU/d for 5 days; placebo</td></tr>
+        <tr><td>Notes</td><td>Study location: India (high child and adult mortality)Cause of diarrhoea: rotavirus in 30%</td></tr>
+        <tr><td>Risk of bias</td></tr>
+        <tr><td>Bias</td><td>Authors' judgement</td><td>Support for judgement</td></tr>
+        <tr><td>Random sequence generation (selection bias)</td><td>Low risk</td><td>Computer list</td></tr>
+        <tr><td>Allocation concealment (selection bias)</td><td>Unclear risk</td><td>Not described</td></tr>
+        <tr><td>Blinding of participants and personnel (performance bias) All outcomes</td><td>Low risk</td><td>Identical sachets</td></tr>
+        <tr><td>Blinding of outcome assessment (detection bias) All outcomes</td><td>Low risk</td><td>Blinded</td></tr>
+        <tr><td>Incomplete outcome data (attrition bias) All outcomes</td><td>High risk</td><td>30% lost</td></tr>
+        <tr><td>Selective reporting (reporting bias)</td><td>Low risk</td><td>All reported</td></tr>
+      </tbody></table></table-wrap>
+      <table-wrap><caption><p>Beta‐Gamma 1999</p></caption><table><tbody>
+        <tr><td>Interventions</td><td>S. boulardii 250 mg twice daily and B. clausii spores; no probiotic</td></tr>
+        <tr><td>Notes</td><td>Location: Thailand; low child and adult mortalityNutritional status: not stated</td></tr>
+      </tbody></table></table-wrap>
+    </sec>
+    <sec><title>Characteristics of excluded studies [ordered by study ID]</title>
+      <table-wrap><table><tbody>
+        <tr><td>Study</td><td>Reason for exclusion</td></tr>
+        <tr><td>Delta 2005</td><td>No non‐probiotic group</td></tr>
+      </tbody></table></table-wrap>
+    </sec>
+    <table-wrap><label>Comparison 1</label><caption><p>Primary outcomes</p></caption><table><tbody>
+      <tr><td>Outcome or subgroup title</td><td>No. of studies</td><td>No. of participants</td><td>Statistical method</td><td>Effect size</td></tr>
+      <tr><td>1.1 Diarrhoea lasting ≥ 48 hours</td><td>2</td><td>300</td><td>Risk Ratio (M‐H, Random, 95% CI)</td><td>0.70 [0.50, 0.98]</td></tr>
+      <tr><td>1.2 Mean duration of diarrhoea</td><td>2</td><td>300</td><td>Mean Difference (IV, Random, 95% CI)</td><td>‐20.00 [‐30.00, ‐10.00]</td></tr>
+    </tbody></table></table-wrap>
+  </body>
+  <back>
+    <ref-list><title>References</title>
+      <ref-list><title>References to studies included in this review</title>
+        <ref-list><title>Alpha 2001 {published data only}</title>
+          <ref><mixed-citation><article-title>A trial of LGG</article-title><year>2001</year>
+            <pub-id pub-id-type="pmcid">PMC111</pub-id><pub-id pub-id-type="pmid">1001</pub-id></mixed-citation></ref></ref-list>
+        <ref-list><title>Beta‐Gamma 1999 {published data only}</title>
+          <ref><mixed-citation><article-title>Two probiotics</article-title><year>1999</year><pub-id pub-id-type="pmid">1002</pub-id></mixed-citation></ref>
+          <ref><mixed-citation><article-title>Follow-up report</article-title><year>2000</year><pub-id pub-id-type="pmid">1003</pub-id></mixed-citation></ref></ref-list>
+      </ref-list>
+      <ref-list><title>References to studies excluded from this review</title>
+        <ref-list><title>Delta 2005 {published data only}</title>
+          <ref><mixed-citation><article-title>Probiotic A vs probiotic B</article-title><year>2005</year><pub-id pub-id-type="pmid">2001</pub-id></mixed-citation></ref></ref-list>
+      </ref-list>
+    </ref-list>
+  </back>
+</article>

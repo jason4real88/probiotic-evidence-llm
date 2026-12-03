@@ -1,0 +1,27 @@
+study_ids,pmid,gold,model_decision,model_reason,cochrane_exclusion_reason
+Korviakova 2000,11210639,excluded,unsure,other,Not a randomized controlled trial; probiotic vs antibiotic
+Agarwal 2001,11521004,excluded,unsure,other,No non-probiotic group. Participants included in Agarwal 2002 study
+Boudraa 2001,11593127,included,exclude,no_valid_control,
+Agarwal 2002,12556949,excluded,include,none,No non-probiotic group
+Kaila 1992,1324462,excluded,include,none,No non-probiotic group
+Beck 1961,13688370,excluded,unsure,other,Not a randomized controlled trial
+Sudarmo 2003,15115098,excluded,unsure,other,"Other than the probiotic, unclear whether 2 intervention groups were treated the same. Probiotic group received high-lactose formula containing B bifidum. Unclear whether control group received high-lactose or normal formula"
+Salazar-Lindo 2004,15345099,excluded,include,none,Mean duration of diarrhoea reported from responders only; children with ongoing diarrhoea excluded from analysis
+Isolauri 1991,1905394,excluded,include,none,No non-probiotic group
+Misra 2009,19559297,excluded,include,none,No outcomes reported that could be included in this review
+Savas-Erdeve 2009,19817264,excluded,include,none,"Study of amoebiasis-associated diarrhoea, not acute infectious diarrhoea"
+Grandi 2009; Grandy 2010,20735858,excluded,include,none,
+Mitra 1990,2203662,excluded,include,none,No non-probiotic group
+Sindhu 2014,24501384,excluded,include,none,Included children with chronic diarrhoea and with a recent history of yoghurt consumption
+Sharif 2017,28321826,excluded,include,none,Synbiotic evaluated and controls did not receive prebiotic
+Pernica 2017,28991918,excluded,include,none,No usable efficacy data
+Tojo 1987,3144842,excluded,unsure,other,Unclear whether diarrhoea acute and whether a randomized controlled trial
+Chapoy 1985,3896108,excluded,unsure,other,Quasi-randomized: alternate allocation to study arms
+Pene 1966,4285619,excluded,unsure,other,"No non-probiotic group; participants with diarrhoea of various causes (infectious, post-antibiotic) grouped together"
+Pearce 1974,4589843,excluded,unsure,other,Intervention groups not treated equally; calcium carbonate given as placebo and may have reduced diarrhoea in the non-probiotic group
+Ortlieb 1974,4822260,excluded,unsure,other,Participants with acute diarrhoea and antibiotic-associated diarrhoea combined
+Alexander 1971,5135364,excluded,unsure,other,Not a randomized controlled trial; no non-probiotic group
+Camarri 1981,7028412,excluded,unsure,other,Intervention groups not treated equally; antibiotics given to the non-probiotic group
+Gracheva 1996,8820685,excluded,unsure,other,No non-probiotic group
+Bhatnagar 1998,9627593,included,exclude,no_specified_probiotic,
+Rautanen 1998,9797599,excluded,unsure,other,No data for placebo group presented
