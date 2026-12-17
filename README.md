@@ -1,5 +1,7 @@
 # Probiotic Evidence LLM
 
+**[Interactive explorer](https://jason4real88.github.io/probiotic-evidence-llm/)**: browse every screening and eligibility decision against Cochrane, and recompute the meta-analysis in your browser (leave trials out, switch DerSimonian–Laird and REML).
+
 An LLM-assisted systematic review and meta-analysis of probiotics for acute infectious diarrhoea, **scored stage by stage against a published Cochrane review**. The pipeline:
 
 1. searches PubMed;
@@ -15,6 +17,7 @@ probevid run eligibility   # final include/exclude on included + excluded trials
 probevid run extract       # arms, outcomes, risk of bias, with quote verification
 probevid evaluate          # every stage vs the Cochrane review
 probevid export && Rscript analysis/meta_analysis.R
+python analysis/build_site.py   # data files for the explorer in docs/ (GitHub Pages)
 ```
 
 ## Results

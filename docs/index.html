@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM-assisted probiotic meta-analysis · Interactive explorer</title>
+<meta name="description" content="Browse every screening decision Claude made on 3,328 PubMed records, check each against a Cochrane review, and recompute the meta-analysis in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top">
+  <p class="eyebrow">Interactive explorer · one full run on Claude Haiku 5.5, scored against Cochrane</p>
+  <h1>Can an LLM do a systematic review?</h1>
+  <p class="lede">Claude screened 3,328 PubMed records on probiotics for acute infectious diarrhoea, decided which trials were eligible, and extracted their data. Every stage was checked against the published Cochrane review (Collinson et al., 2020). Browse each decision and recompute the meta-analysis yourself.</p>
+  <nav class="toc" aria-label="Sections">
+    <a href="#screening">Screening, 3,328 records</a>
+    <a href="#eligibility">Eligibility, 118 articles</a>
+    <a href="#meta">Meta-analysis</a>
+    <a href="#extraction">Extraction accuracy</a>
+    <a href="#cost">Cost</a>
+    <a href="https://github.com/jason4real88/probiotic-evidence-llm">Code and method on GitHub ↗</a>
+  </nav>
+  <div class="tiles" id="tiles"></div>
+</header>
+
+<main class="wrap">
+  <section class="card" id="screening">
+    <h2>Title and abstract screening</h2>
+    <p class="sub">Claude read each title and abstract and answered include, exclude or unsure. Records it did not exclude go forward to full-text review. A record counts as relevant if it reports a trial the Cochrane review included.</p>
+    <div class="controls">
+      <div class="control">"Unsure" counts as <div class="seg" id="s-unsure"></div></div>
+    </div>
+    <div class="two-col">
+      <div>
+        <table class="cm" id="s-cm" aria-label="Confusion matrix, screening"></table>
+        <p class="note">Rows: Claude's decision. Columns: the Cochrane review.</p>
+      </div>
+      <div class="stats" id="s-stats"></div>
+    </div>
+    <h3 style="margin-top:20px">Browse the records</h3>
+    <div class="controls">
+      <div class="control">Search titles <input type="search" id="s-q" placeholder="e.g. boulardii, rotavirus, 1998" style="min-width:240px"></div>
+      <div class="control">Claude's decision <select id="s-dec"><option value="">All</option><option value="i">Include</option><option value="u">Unsure</option><option value="e">Exclude</option></select></div>
+      <div class="control">Cochrane <select id="s-gold"><option value="">All</option><option value="1">Included trial</option><option value="0">Not included</option></select></div>
+      <div class="control">Agreement <select id="s-agree"><option value="">All</option><option value="tp">Correctly kept</option><option value="fn">Missed (relevant but excluded)</option><option value="fp">Kept but not relevant</option><option value="tn">Correctly excluded</option></select></div>
+    </div>
+    <div id="s-list"></div>
+    <div class="pager" id="s-pager"></div>
+  </section>
+
+  <section class="card" id="eligibility">
+    <h2>Final eligibility</h2>
+    <p class="sub">The 118 articles the Cochrane authors read in full (64 included trials, 54 excluded). Claude decided from the abstract, or from the open full text where one exists.</p>
+    <div class="controls">
+      <div class="control">"Unsure" counts as <div class="seg" id="e-unsure"></div></div>
+      <label class="check"><input type="checkbox" id="e-dis" checked> Show only disagreements with Cochrane</label>
+    </div>
+    <div class="stats" id="e-stats" style="margin-bottom:12px"></div>
+    <div class="scroll" style="max-height:480px"><table class="data" id="e-table"></table></div>
+  </section>
+
+  <section class="card" id="meta">
+    <h2>Meta-analysis: recompute it yourself</h2>
+    <p class="sub">Random-effects pooling of the effects Claude extracted, computed in your browser. Click a trial to leave it out. With the default selections the numbers match the project's R output (<code>metafor</code>).</p>
+    <div class="controls">
+      <div class="control">Outcome <div class="seg" id="m-outcome"></div></div>
+      <div class="control">Estimator <div class="seg" id="m-method"></div></div>
+      <label class="check" id="m-approx-wrap"><input type="checkbox" id="m-approx"> Include trials converted from median/IQR (Wan 2014)</label>
+    </div>
+    <div id="forest"></div>
+    <div class="pooled" id="m-pooled"></div>
+    <p class="note" id="m-note"></p>
+  </section>
+
+  <section class="card" id="extraction">
+    <h2>Extraction accuracy</h2>
+    <p class="sub">For each of the 64 included trials with a PubMed record: the probiotic species and country Claude extracted, against the review's tables. Every number used in the meta-analysis had to appear in a quote found verbatim in the source.</p>
+    <div class="stats" id="x-stats" style="margin-bottom:14px"></div>
+    <div class="two-col">
+      <div>
+        <h3>Risk-of-bias agreement with Cochrane, by domain</h3>
+        <div class="legend" id="rob-legend" style="margin:0 0 4px"></div>
+        <div id="rob-chart"></div>
+        <p class="note">Abstracts rarely report these details, so the model mostly answers "unclear" there; Cochrane read every full text.</p>
+      </div>
+      <div>
+        <h3>Per trial</h3>
+        <div class="controls" style="margin-top:0">
+          <label class="check"><input type="checkbox" id="x-miss"> Only species mismatches</label>
+          <div class="control"><select id="x-src"><option value="">All sources</option><option value="fulltext">Open full text</option><option value="abstract">Abstract only</option></select></div>
+        </div>
+        <div class="scroll" style="max-height:420px"><table class="data" id="x-table"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="cost">
+    <h2>Cost</h2>
+    <p class="sub">Every request in the run, summed from the token usage the API logged. Almost all ran through the Message Batches API, with prompt caching.</p>
+    <div class="scroll" style="max-height:none"><table class="data" id="cost-table"></table></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Reference standard: Collinson S, et al. <a href="https://doi.org/10.1002/14651858.CD003048.pub4">Probiotics for treating acute infectious diarrhoea</a>. Cochrane Database Syst Rev 2020;12:CD003048 (CC BY-NC 4.0). This page shows titles, PMIDs and Claude's own decisions and short rationales; abstracts, full texts and the verbatim evidence quotes are not republished. Data built by <code>analysis/build_site.py</code> in the <a href="https://github.com/jason4real88/probiotic-evidence-llm">project repository</a>. Built by <a href="https://jason4real88.github.io/">Zijian Qiu</a>.</p>
+</footer>
+
+<div class="tooltip" id="tooltip" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
